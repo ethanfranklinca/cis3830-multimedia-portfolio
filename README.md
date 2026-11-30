@@ -1,2 +1,17 @@
-# cis3830-multimedia-portfolio
-Coursework and multimedia projects for CIS 3830
+# CIS 3830 Multimedia Portfolio
+
+## Student Information
+- Name: Ethan Franklin
+- Course: CIS 3830
+
+## About This Repository
+This repository contains my weekly coursework, exercises, and multimedia projects for CIS 3830. I use Git and GitHub to track changes and organize my work throughout the semester.
+
+## Directory Structure
+Weekly coursework is organized into folders named `week-01` through `week-15`. Each folder contains a README describing that week's work and any related project files.
+
+The `evidence` folder contains my GitHub Student Developer Pack status screenshot.
+
+## Development Tools
+- Git for local version control
+- GitHub for repository hosting and collaboration
