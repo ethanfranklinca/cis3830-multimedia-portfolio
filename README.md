@@ -10,7 +10,7 @@ This repository contains my weekly coursework, exercises, and multimedia project
 ## Directory Structure
 Weekly coursework is organized into folders named `week-01` through `week-15`. Each folder contains a README describing that week's work and any related project files.
 
-The `evidence` folder contains my GitHub Student Developer Pack status screenshot.
+The `student-pack-verification.png` file contains proof of my approved GitHub Student Developer Pack status.
 
 ## Development Tools
 - Git for local version control
