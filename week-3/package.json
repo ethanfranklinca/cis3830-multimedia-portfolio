@@ -1,0 +1,14 @@
+{
+  "name": "cis3830-week-3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "melonjs": "^20.22.0",
+    "vite": "^8.4.5"
+  }
+}

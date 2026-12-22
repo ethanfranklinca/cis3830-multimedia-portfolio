@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIS 3830 · Week 3</title>
+<style>
+  body { margin: 32px auto; padding: 0 16px; max-width: 1000px;
+         background: #111827; color: #f8fafc; font: 16px system-ui; }
+  main { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; }
+  canvas { display: block; max-width: 100%; height: auto; }
+  output { display: block; margin: 12px 0; font-family: monospace; }
+  button { padding: 8px 12px; cursor: pointer; }
+</style>
+<h1>Week 3 Game Lab</h1>
+<main>
+  <section>
+    <h2>Crystal Maze</h2>
+    <p>Arrow keys to move. Collect every crystal.</p>
+    <canvas id="maze" width="440" height="280"></canvas>
+    <output id="maze-status"></output>
+    <button id="reset-maze">Reset maze</button>
+  </section>
+  <section>
+    <h2>Rooftop Hop · melonJS</h2>
+    <p>A / D to move. Space to jump onto the roofs.</p>
+    <div id="platformer"></div>
+    <output id="platform-status">Loading assets…</output>
+  </section>
+</main>
+<script type="module" src="/main.js"></script>
+</html>
